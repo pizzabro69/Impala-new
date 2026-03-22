@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gymnastiekvereniging Impala Leusden - Turnen voor alle leeftijden. Van kleuter tot senior, recreatief tot wedstrijdniveau.">
+  <title>GV Impala | Gymnastiekvereniging Leusden</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo">
+        <img src="images/logo.png" alt="GV Impala Logo">
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+
+        <!-- Aanbod Dropdown -->
+        <li class="nav-item has-dropdown">
+          <a href="pages/aanbod/index.html" class="nav-link">Aanbod</a>
+          <div class="dropdown-menu">
+            <a href="pages/peuter-en-kleutergymnastiek-3-t-m-6-jaar/index.html">Peuter & Kleuter (1-6 jaar)</a>
+            <a href="pages/aanbod/turnen/index.html">Recreatief Turnen (5+ jaar)</a>
+            <a href="pages/aanbod/turnen-selectie/index.html">Selectie Turnen</a>
+            <a href="pages/aanbod/freerunnen/index.html">Freerunning (8+ jaar)</a>
+            <a href="pages/aanbod/oud-selectie-leden/index.html">Vrije Training (16+ jaar)</a>
+            <a href="pages/gym-50/index.html">50+ Gym</a>
+          </div>
+        </li>
+
+        <li><a href="pages/lesrooster/index.html" class="nav-link">Lesrooster</a></li>
+
+        <!-- Informatie Dropdown -->
+        <li class="nav-item has-dropdown">
+          <a href="pages/informatie/index.html" class="nav-link">Informatie</a>
+          <div class="dropdown-menu">
+            <a href="pages/informatie/contributie/index.html">Contributie</a>
+            <a href="pages/informatie/verenigingskleding-recreatie/index.html">Verenigingskleding</a>
+            <a href="pages/informatie/gedragscode/index.html">Gedragscode</a>
+            <div class="dropdown-divider"></div>
+            <a href="pages/documenten/index.html">Documenten</a>
+            <a href="pages/clubapp/index.html">ClubApp</a>
+          </div>
+        </li>
+
+        <!-- Organisatie Dropdown -->
+        <li class="nav-item has-dropdown">
+          <a href="pages/organisatie-2/index.html" class="nav-link">Organisatie</a>
+          <div class="dropdown-menu">
+            <a href="pages/organisatie-2/bestuur/index.html">Bestuur</a>
+            <a href="pages/organisatie-2/leiding/index.html">Trainers</a>
+            <a href="pages/organisatie-2/commissies-new/index.html">Commissies</a>
+          </div>
+        </li>
+
+        <li><a href="pages/contact/index.html" class="nav-link">Contact</a></li>
+        <li><a href="pages/aanmelden-lid-proefles/index.html" class="nav-cta">Gratis Proefles</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu openen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <!-- Background Image Slider -->
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <img src="images/hero-trampoline.jpg" alt="Trampoline springen">
+      </div>
+      <div class="hero-slide">
+        <img src="images/hero-rhythmic.jpg" alt="Ritmische gymnastiek">
+      </div>
+      <div class="hero-slide">
+        <img src="images/hero-ball.jpg" alt="Gymnastiek met bal">
+      </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Floating Shapes -->
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+          </svg>
+          Al 50+ jaar in Leusden
+        </div>
+        <h1>Ontdek de <span class="highlight">Gymnast</span> in Jezelf</h1>
+        <p>De plek waar kinderen, jongeren en volwassenen hun passie voor turnen ontdekken. Van je eerste koprol tot wedstrijdniveau - bij Impala groei je!</p>
+        <div class="hero-buttons">
+          <a href="#proefles" class="btn btn-accent">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            Gratis Proefles
+          </a>
+          <a href="#aanbod" class="btn btn-secondary">Bekijk Aanbod</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Actieve leden</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Trainers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Jaar ervaring</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-container">
+          <img src="images/hero-rhythmic.jpg" alt="Ritmische gymnastiek">
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="floating-card floating-card-1">
+          <div class="floating-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div class="floating-card-text">
+            Gecertificeerd
+            <span>KNGU erkend</span>
+          </div>
+        </div>
+
+        <div class="floating-card floating-card-2">
+          <div class="floating-card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div class="floating-card-text">
+            Voor alle leeftijden
+            <span>1 tot 80+ jaar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- Services/Programs Section -->
+  <section class="services" id="aanbod">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Ons Aanbod</span>
+        <h2>Turnen voor Iedereen</h2>
+        <p>Van peuter tot 50+, van beginnend tot gevorderd. Bij Impala vind je een passende les voor elke leeftijd en elk niveau.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1: Kleuter -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3>Peuter & Kleuter Gym</h3>
+          <p>Spelenderwijs bewegen en motorische ontwikkeling stimuleren. Samen met ouders of zelfstandig.</p>
+          <span class="age-tag">1 - 6 jaar</span>
+        </div>
+
+        <!-- Card 2: Recreatief Turnen -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3>Recreatief Turnen</h3>
+          <p>Leer de basis van turnen in een leuke, ontspannen sfeer. Toestellen, vloer en trampoline.</p>
+          <span class="age-tag">5+ jaar</span>
+        </div>
+
+        <!-- Card 3: Selectie Turnen -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+            </svg>
+          </div>
+          <h3>Selectie Turnen</h3>
+          <p>Voor talentvolle turners die zich willen ontwikkelen tot wedstrijdniveau. Intensieve training.</p>
+          <span class="age-tag">Op uitnodiging</span>
+        </div>
+
+        <!-- Card 4: Freerunning -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+            </svg>
+          </div>
+          <h3>Freerunning</h3>
+          <p>Ontdek parkour en freerunning. Leer spectaculaire bewegingen in een veilige omgeving.</p>
+          <span class="age-tag">8+ jaar</span>
+        </div>
+
+        <!-- Card 5: Trampoline -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+            </svg>
+          </div>
+          <h3>Trampoline</h3>
+          <p>Spring de hoogte in! Leer salto's en andere spectaculaire sprongen op de trampoline.</p>
+          <span class="age-tag">6+ jaar</span>
+        </div>
+
+        <!-- Card 6: 50+ Gym -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+            </svg>
+          </div>
+          <h3>50+ Gym</h3>
+          <p>Fit blijven op latere leeftijd. Oefeningen gericht op kracht, balans en flexibiliteit.</p>
+          <span class="age-tag">50+ jaar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="over-ons">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Waarom Impala?</span>
+        <h2>Meer dan alleen turnen</h2>
+        <p>Bij Impala draait het om plezier, ontwikkeling en een hechte gemeenschap.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3>Ervaren Trainers</h3>
+          <p>Gediplomeerde en enthousiaste trainers die het beste uit elke turner halen.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <h3>Moderne Accommodatie</h3>
+          <p>Volledig uitgeruste turnzalen met professionele toestellen en materialen.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3>Gezellige Club</h3>
+          <p>Een warme vereniging waar iedereen welkom is en vriendschappen ontstaan.</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3>Veilig Sporten</h3>
+          <p>Veiligheid staat voorop. Gecertificeerde begeleiding en kwalitatieve materialen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section class="schedule" id="lesrooster">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Lesrooster</span>
+        <h2>Wanneer kun je turnen?</h2>
+        <p>Bekijk ons weekrooster en vind een lestijd die bij jou past.</p>
+      </div>
+
+      <div class="schedule-table-wrapper">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Dag</th>
+              <th>Tijd</th>
+              <th>Les</th>
+              <th>Leeftijd</th>
+              <th>Locatie</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="schedule-day">Maandag</td>
+              <td class="schedule-time">15:30 - 16:30</td>
+              <td>Kleuterturnen</td>
+              <td>3-6 jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Maandag</td>
+              <td class="schedule-time">16:30 - 17:30</td>
+              <td>Recreatief Turnen</td>
+              <td>6-10 jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Dinsdag</td>
+              <td class="schedule-time">16:00 - 17:30</td>
+              <td>Selectie Training</td>
+              <td>Op uitnodiging</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Woensdag</td>
+              <td class="schedule-time">14:00 - 15:00</td>
+              <td>Peuter & Ouder Gym</td>
+              <td>1-3 jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Woensdag</td>
+              <td class="schedule-time">15:00 - 16:00</td>
+              <td>Kleuterturnen</td>
+              <td>3-6 jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Donderdag</td>
+              <td class="schedule-time">17:00 - 18:00</td>
+              <td>Freerunning</td>
+              <td>8+ jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Donderdag</td>
+              <td class="schedule-time">19:00 - 20:00</td>
+              <td>Trampoline</td>
+              <td>6+ jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+            <tr>
+              <td class="schedule-day">Vrijdag</td>
+              <td class="schedule-time">10:00 - 11:00</td>
+              <td>50+ Gym</td>
+              <td>50+ jaar</td>
+              <td>Sporthal Berkelwijk</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="text-align: center; margin-top: 2rem;">
+        <p class="text-secondary">Het volledige rooster met alle groepen vind je in onze ClubApp</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="proefles">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Probeer een Gratis Proefles!</h2>
+        <p>Benieuwd of turnen iets voor jou of je kind is? Kom vrijblijvend een les uitproberen. Geen verplichtingen, wel veel plezier!</p>
+        <div class="cta-buttons">
+          <a href="#contact" class="btn btn-accent">Aanmelden Proefles</a>
+          <a href="tel:+31334941234" class="btn btn-secondary" style="border-color: white; color: white;">Bel Ons</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Contact</span>
+        <h2>Neem Contact Op</h2>
+        <p>Heb je vragen of wil je je aanmelden? We helpen je graag!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contactgegevens</h3>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div class="contact-item-content">
+              <h4>Turnhal</h4>
+              <p>Sporthal Berkelwijk<br>Berkelweg 27a<br>3832 AJ Leusden</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div class="contact-item-content">
+              <h4>E-mail</h4>
+              <p><a href="mailto:info@gvimpala.nl">info@gvimpala.nl</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <div class="contact-item-content">
+              <h4>Telefoon</h4>
+              <p><a href="tel:+31334941234">033 - 494 1234</a></p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://facebook.com/gvimpala" class="social-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com/gvimpala" class="social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Naam *</label>
+            <input type="text" id="name" name="name" required placeholder="Je volledige naam">
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mailadres *</label>
+            <input type="email" id="email" name="email" required placeholder="je@email.nl">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Telefoonnummer</label>
+            <input type="tel" id="phone" name="phone" placeholder="06 - 12345678">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Onderwerp</label>
+            <select id="subject" name="subject">
+              <option value="">Selecteer een onderwerp</option>
+              <option value="proefles">Aanmelden proefles</option>
+              <option value="lidmaatschap">Lidmaatschap</option>
+              <option value="vraag">Algemene vraag</option>
+              <option value="anders">Anders</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Bericht *</label>
+            <textarea id="message" name="message" required placeholder="Je bericht..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Verstuur Bericht</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="GV Impala Logo">
+          <p>Gymnastiekvereniging Impala is al meer dan 50 jaar dé turnvereniging van Leusden. Voor jong en oud, van beginner tot wedstrijdturner.</p>
+          <div class="social-links">
+            <a href="https://facebook.com/gvimpala" class="social-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com/gvimpala" class="social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Aanbod</h4>
+          <ul class="footer-links">
+            <li><a href="#aanbod">Peuter & Kleuter Gym</a></li>
+            <li><a href="#aanbod">Recreatief Turnen</a></li>
+            <li><a href="#aanbod">Selectie Turnen</a></li>
+            <li><a href="#aanbod">Freerunning</a></li>
+            <li><a href="#aanbod">Trampoline</a></li>
+            <li><a href="#aanbod">50+ Gym</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Vereniging</h4>
+          <ul class="footer-links">
+            <li><a href="#over-ons">Over Ons</a></li>
+            <li><a href="#lesrooster">Lesrooster</a></li>
+            <li><a href="#">Bestuur</a></li>
+            <li><a href="#">Nieuws</a></li>
+            <li><a href="#">Documenten</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Praktisch</h4>
+          <ul class="footer-links">
+            <li><a href="#proefles">Proefles</a></li>
+            <li><a href="#">Lid Worden</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Gymnastiekvereniging Impala Leusden. Alle rechten voorbehouden.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
